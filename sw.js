@@ -17,11 +17,11 @@
  *   - Everything else (hashed JS/CSS, icons, manifest): CACHE FIRST. Vite
  *     names those files by content hash, so a cached copy is never stale.
  */
-const VERSION = '44dfce948bf4';
+const VERSION = '4a3d8d5692d1';
 const PRECACHE = [
   "./",
+  "./assets/index-BirLk-if.js",
   "./assets/index-CNi78a_t.css",
-  "./assets/index-YCtKtbLe.js",
   "./icons/apple-touch-icon.png",
   "./icons/favicon-48.png",
   "./icons/icon-192.png",
