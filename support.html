@@ -1,0 +1,101 @@
+<!doctype html>
+<!--
+  The support page the App Store listing links to (2026-12-14). Hand-authored
+  and self-contained: no script, no web font. Its sibling is privacy.html; they
+  link to each other by relative path, so they must be published side by side.
+  Every answer here is something the app does today — when one of them changes
+  (the saves, the sound button, the minimum iOS), change it here too:
+    saves       src/services/run-save.ts (every wave break, never mid-wave)
+    the backup  src/services/durable-saves.ts (native storage, so in a backup)
+    sound       the three-state button of v1.30.0; "silent when Silent mode is
+                on" is what the web view is expected to do and is on the phone
+                checklist in docs/GOING-LIVE.html — confirm it there
+    combat      src/ui/WaveScout.tsx, src/game/sim.ts (focusEnemy)
+    devices     iPhone only, iOS 17 (src/services/native-shell.test.ts)
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Support · O.G. Tower Defense</title>
+<meta name="description" content="Help and contact for O.G. Tower Defense on iPhone.">
+<style>
+:root {
+  --bg: #f1f7fc; --surface: #ffffff; --ink: #1d2932; --muted: #586a78; --line: #d3e0ea;
+  --sky: #1273c4; --sun: #ffd93d; --on-sun: #2b2118;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0c141b; --surface: #141f29; --ink: #e5eef5; --muted: #93a6b5; --line: #25353f; --sky: #62b8f6; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 17px/1.6 -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+main {
+  max-width: 44rem; margin: 0 auto;
+  padding: 40px max(20px, env(safe-area-inset-right, 0px)) 64px max(20px, env(safe-area-inset-left, 0px));
+}
+.eyebrow { margin: 0 0 6px; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+h1 { margin: 0; font-size: clamp(30px, 6vw, 40px); line-height: 1.1; letter-spacing: -0.02em; }
+.contact {
+  margin: 28px 0 0; padding: 18px 20px; background: var(--surface);
+  border: 1px solid var(--line); border-left: 6px solid var(--sun); border-radius: 10px;
+}
+.contact p { margin: 0; }
+.contact .address { font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
+.contact .ask { margin-top: 6px; color: var(--muted); font-size: 15px; }
+h2 { margin: 40px 0 0; font-size: 20px; letter-spacing: -0.01em; }
+h3 { margin: 24px 0 0; font-size: 17px; }
+p { margin: 6px 0 0; max-width: 65ch; }
+a { color: var(--sky); text-underline-offset: 2px; }
+footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+footer a { margin-right: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <p class="eyebrow">O.G. Tower Defense</p>
+  <h1>Support</h1>
+
+  <div class="contact">
+    <p class="address"><a href="mailto:pmog123@hotmail.com?subject=O.G.%20Tower%20Defense%20support">pmog123@hotmail.com</a></p>
+    <p class="ask">If something went wrong, say which iPhone you have, its iOS version, the game's version (it is on the title screen) and what you were doing. A screenshot helps.</p>
+  </div>
+
+  <h2>Common questions</h2>
+
+  <h3>Is my war saved?</h3>
+  <p>Yes, on your iPhone, at every break between waves. If the app is closed in the middle of a wave, CONTINUE brings you back to the start of that wave with the army you had.</p>
+
+  <h3>Does it need the internet or an account?</h3>
+  <p>No. The whole game is in the app. It never connects to anything, and there is nothing to sign in to.</p>
+
+  <h3>How do I stop a healer or a boss?</h3>
+  <p>Tap SCOUT to see enemy health and suggested towers. During a fight, cancel any tower placement first. Tap the enemy to focus fire, even while paused. Towers that can reach it give it priority. Tap its health readout to clear the order.</p>
+
+  <h3>I hear nothing.</h3>
+  <p>Turn off Silent mode and check the volume. Open Settings from the menu or the ? briefing to turn music and sound effects on separately. The speaker button cycles through quick presets.</p>
+
+  <h3>How can I turn off the shake or taps?</h3>
+  <p>Open Settings to switch off screen shake, hit flashes or haptics. Your choices stay on this device.</p>
+
+  <h3>How do I move my progress to a new iPhone?</h3>
+  <p>It travels in your iPhone's backup. Set the new iPhone up from a backup of the old one and the war comes with it. The game has no cloud save of its own.</p>
+
+  <h3>What happens if I delete the app?</h3>
+  <p>Your progress is deleted with it. Installing the game again starts a new war, unless the iPhone is restored from a backup made before.</p>
+
+  <h3>Which iPhones does it run on?</h3>
+  <p>Any iPhone with iOS 17 or later. It plays sideways only.</p>
+
+  <h3>Is there anything else to buy?</h3>
+  <p>No. You buy the game once: no ads, no in-app purchases, no subscription. Apple handles the payment, so a refund or a billing question goes to <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+  <footer>
+    <a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a>
+  </footer>
+</main>
+</body>
+</html>
