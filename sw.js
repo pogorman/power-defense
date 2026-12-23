@@ -1,5 +1,5 @@
 /*
- * O.G. Tower Defense — the app shell's service worker (v1.20.0, the pocket front).
+ * O.G. TD — the app shell's service worker (v1.20.0, the pocket front).
  *
  * This file is a TEMPLATE. vite.config.standalone.ts fills in the two
  * tokens below at build time and emits the result as dist-web/sw.js; the
@@ -17,11 +17,11 @@
  *   - Everything else (hashed JS/CSS, icons, manifest): CACHE FIRST. Vite
  *     names those files by content hash, so a cached copy is never stale.
  */
-const VERSION = '7c518c29cca0';
+const VERSION = 'd3432d7c3ad5';
 const PRECACHE = [
   "./",
-  "./assets/index-BfBxgGKS.css",
-  "./assets/index-y5rSVTuU.js",
+  "./assets/index-Bm6Zb9KG.css",
+  "./assets/index-zzdaKwxR.js",
   "./icons/apple-touch-icon.png",
   "./icons/favicon-48.png",
   "./icons/icon-192.png",
